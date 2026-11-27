@@ -1,7 +1,0 @@
-*.exe
-*.o
-*.out
-.vscode/
-.idea/
-*.dev
-*.layout
